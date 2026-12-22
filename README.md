@@ -28,3 +28,7 @@ Static files only, no build step, no network requests. All art is canvas shapes 
 - `game/src/main.js` — input and puzzle logic
 - `main.ts` — hand-in program: copies `game/` and `screenshots/` to `/output` and writes `dossier.json`
 - `screenshots/` — real renders of the game, cover first
+
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/yangtaili522-spec/the-ninth-bell-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/yangtaili522-spec/the-ninth-bell-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
